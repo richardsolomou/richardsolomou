@@ -4,7 +4,7 @@ Product Engineer at <img alt="PostHog" height="12" width="12" src="https://solom
 
 ## Projects
 
-- ⚔️ [praetorium.gg](https://github.com/richardsolomou/praetorium.gg): Build a Warhammer 40,000 army list. Track the battle live from each player's phone.
+- ⚔️ [praetorium.gg](https://github.com/richardsolomou/praetorium.gg): Warhammer 40,000 army building and game tracking, from setup to final score.
 - ⚡ [stl.quest](https://github.com/richardsolomou/stl.quest): A private 3D-print request and production queue for resin and filament printers.
 - 🧲 [hobbykit.app](https://github.com/richardsolomou/hobbykit.app): Printable bases, trays, holders, and paint racks for the tabletop hobby.
 - ✂️ [remove-bg](https://github.com/richardsolomou/remove-bg): AI background removal, fully client-side. No uploads, no paywalls.
@@ -13,4 +13,4 @@ Product Engineer at <img alt="PostHog" height="12" width="12" src="https://solom
 
 ## Packages
 
-- 🧱 [ras-stack](https://github.com/richardsolomou/ras-stack): A practical TypeScript stack with strong defaults and room to make it yours.
+- 🧱 [ras-stack](https://github.com/richardsolomou/ras-stack): Opinionated recipes for TypeScript web apps. Copy them in, extend them, own them.
